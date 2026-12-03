@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796285618 source:c:\users\uczeñ16\desktop\programy\dron\main.cpp
+	<iostream>
+	<fstream>
+	<math.h>
+
